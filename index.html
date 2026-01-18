@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Pedidos de Pañales</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <header>
+    <h1>🍼 Pedidos de Pañales</h1>
+  </header>
+
+  <main>
+
+    <section id="catalogo">
+      <h2>Catálogo</h2>
+      <div id="lista-productos"></div>
+    </section>
+
+    <section id="carrito">
+      <h2>🛒 Carrito</h2>
+      <div id="items-carrito"></div>
+      <p id="total">Total: $0</p>
+    </section>
+
+    <section id="checkout">
+      <h2>Finalizar pedido</h2>
+
+      <h3>Entrega</h3>
+      <label>
+        <input type="radio" name="entrega" value="Retiro en local" checked>
+        Retiro en local
+      </label><br>
+      <label>
+        <input type="radio" name="entrega" value="Delivery sin cargo">
+        Delivery sin cargo
+      </label>
+
+      <h3>Pago</h3>
+      <label>
+        <input type="radio" name="pago" value="total" checked onclick="calcularPago()">
+        Pago total
+      </label><br>
+      <label>
+        <input type="radio" name="pago" value="parcial" onclick="calcularPago()">
+        Pago parcial (seña)
+      </label>
+
+      <div id="resumen"></div>
+
+      <button onclick="enviarWhatsApp()">Enviar pedido por WhatsApp</button>
+    </section>
+
+  </main>
+
+  <script src="js/productos.js"></script>
+  <script src="js/carrito.js"></script>
+  <script src="js/checkout.js"></script>
+
+</body>
+</html>
